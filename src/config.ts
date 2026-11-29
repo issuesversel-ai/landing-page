@@ -19,7 +19,7 @@ export const SITE_CONFIG = {
   communityName: 'অফিসিয়াল প্রাইভেট কমিউনিটি',
   subtitle:
     'আমাদের সকল কার্যক্রম, প্রয়োজনীয় আপডেট ও গাইডলাইন নিয়মিতভাবে অফিসিয়াল চ্যানেলে শেয়ার করা হয়\u00A0।',
-  telegramUrl: 'https://t.me/+lGBJkjHZ0K4xY2Q1',
+  telegramUrl: 'https://t.me/+7GsvqcCciC00OGNl',
   telegramUsername: '@BuiltForSuccessOfficial',
   contactEmail: 'contact@builtforsuccessofficial.com',
   ctaLabel: 'এখানে ক্লিক করে জয়েন করুন',
