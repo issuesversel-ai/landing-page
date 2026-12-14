@@ -7,45 +7,40 @@
 
   body {
     font-family: "Hind Siliguri", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-    background-color: #040c12;
+    background-color: #090d16;
     color: #f1f5f9;
   }
 }
 
 .cyber-grid-bg {
-  background-color: #040c12;
+  background-color: #090d16;
   background-image:
-    radial-gradient(circle at 50% 12%, rgba(34, 211, 238, 0.16) 0%, rgba(14, 116, 144, 0.08) 32%, transparent 62%),
-    radial-gradient(circle at 85% 30%, rgba(6, 182, 212, 0.1) 0%, transparent 45%),
-    radial-gradient(circle at 15% 75%, rgba(14, 116, 144, 0.1) 0%, transparent 45%),
-    linear-gradient(to right, rgba(56, 189, 248, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(56, 189, 248, 0.045) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 100% 100%, 34px 34px, 34px 34px;
+    radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.12) 0%, rgba(30, 58, 138, 0.08) 38%, transparent 70%),
+    radial-gradient(circle at 85% 32%, rgba(59, 130, 246, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 15% 78%, rgba(16, 185, 129, 0.05) 0%, transparent 45%),
+    radial-gradient(rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px;
 }
 
 .cta-glow {
   box-shadow:
-    0 0 0 1px rgba(186, 230, 253, 0.7),
-    0 10px 30px rgba(6, 182, 212, 0.42),
-    0 0 38px rgba(34, 211, 238, 0.35),
-    inset 0 1.5px 0 rgba(255, 255, 255, 0.85),
-    inset 0 -2px 6px rgba(8, 145, 178, 0.35);
+    0 0 0 1px rgba(147, 197, 253, 0.35),
+    0 10px 26px rgba(15, 23, 42, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
 }
 
 .cta-glow:hover {
   box-shadow:
-    0 0 0 1px rgba(224, 242, 254, 0.9),
-    0 12px 36px rgba(6, 182, 212, 0.55),
-    0 0 46px rgba(34, 211, 238, 0.5),
-    inset 0 1.5px 0 rgba(255, 255, 255, 0.92),
-    inset 0 -2px 6px rgba(8, 145, 178, 0.35);
+    0 0 0 1px rgba(186, 230, 253, 0.55),
+    0 14px 32px rgba(30, 64, 175, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
 }
 
 .emblem-glow {
   box-shadow:
-    0 0 0 2px rgba(56, 189, 248, 0.65),
-    0 0 32px rgba(34, 211, 238, 0.32),
-    inset 0 0 20px rgba(34, 211, 238, 0.15);
+    0 0 0 1px rgba(148, 163, 184, 0.22),
+    0 14px 32px rgba(2, 6, 23, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
 }
 
 @keyframes gentle-float {
@@ -68,10 +63,10 @@
 
 @keyframes ambient-breathe {
   0%, 100% {
-    opacity: 0.45;
+    opacity: 0.35;
   }
   50% {
-    opacity: 0.8;
+    opacity: 0.65;
   }
 }
 
@@ -98,7 +93,7 @@
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(255, 255, 255, 0.42) 50%,
+    rgba(255, 255, 255, 0.36) 50%,
     transparent 100%
   );
   pointer-events: none;

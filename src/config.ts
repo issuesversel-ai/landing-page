@@ -19,10 +19,12 @@ export const SITE_CONFIG = {
   communityName: 'অফিসিয়াল প্রাইভেট কমিউনিটি',
   subtitle:
     'আমাদের সকল কার্যক্রম, প্রয়োজনীয় আপডেট ও গাইডলাইন নিয়মিতভাবে অফিসিয়াল চ্যানেলে শেয়ার করা হয়\u00A0।',
-  telegramUrl: 'https://t.me/+ltqqi9IzgUk0OWU9',
+  telegramUrl: 'https://t.me/+lGBJkjHZ0K4xY2Q1',
+  whatsappUrl: 'https://whatsapp.com/channel/0029VbDyw9rEgGfPKfZoEZ0z',
   telegramUsername: '@BuiltForSuccessOfficial',
   contactEmail: 'contact@builtforsuccessofficial.com',
-  ctaLabel: 'এখানে ক্লিক করে জয়েন করুন',
+  ctaLabel: 'এখানে ক্লিক করে টেলিগ্রাম এ জয়েন করুন',
+  whatsappCtaLabel: 'এখানে ক্লিক করে হোয়াটসঅ্যাপে জয়েন করুন',
   copyrightText: '© ২০২৬ অফিসিয়াল প্রাইভেট কমিউনিটি · স্বাধীন কমিউনিটি পোর্টাল',
   features: [
     {
@@ -49,12 +51,13 @@ export const SITE_CONFIG = {
       id: 'how-to-join',
       question: 'কীভাবে জয়েন করবো\u00A0?',
       answer:
-        'উপরে থাকা "এখানে ক্লিক করে জয়েন করুন" বাটনে ট্যাপ করুন\u00A0। আপনার ফোনে Telegram অ্যাপ ইনস্টল করা থাকলে সরাসরি চ্যানেলটি ওপেন হবে, এরপর নিচের Join বাটনে ক্লিক করে যুক্ত হতে পারবেন\u00A0।',
+        'উপরে থাকা "এখানে ক্লিক করে টেলিগ্রাম এ জয়েন করুন" অথবা "এখানে ক্লিক করে হোয়াটসঅ্যাপে জয়েন করুন" বাটনে ট্যাপ করুন\u00A0। আপনার ফোনে Telegram বা WhatsApp অ্যাপ ইনস্টল করা থাকলে সরাসরি চ্যানেলটি ওপেন হবে, এরপর Join অথবা Follow বাটনে ক্লিক করে যুক্ত হতে পারবেন\u00A0।',
     },
     {
       id: 'where-updates',
       question: 'সব আপডেট কোথায় পাবো\u00A0?',
-      answer: 'চ্যানেলে সব আপডেট দেওয়া হবে, চ্যানেলটি ভিজিট করলেই পেয়ে যাবেন\u00A0।',
+      answer:
+        'আমাদের টেলিগ্রাম ও হোয়াটসঅ্যাপ দুই চ্যানেলেই সব আপডেট দেওয়া হবে, চ্যানেলগুলো ভিজিট করলেই পেয়ে যাবেন\u00A0।',
     },
   ] as FaqItem[],
 };
