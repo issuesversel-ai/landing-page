@@ -22,7 +22,7 @@ export const SITE_CONFIG: SiteConfig = {
   headerJoinLabel: 'জয়েন',
   heroHeading: 'আমাদের চ্যানেলে জয়েন করুন',
   instructionLabel: 'নিচের বাটনে ক্লিক করুন',
-  telegramUrl: 'https://t.me/+cfRLKbDfCR42N2M1',
+  telegramUrl: 'https://t.me/+ubVP1GXA1pQzOGY9',
   whatsappUrl: 'https://whatsapp.com/channel/0029VbDyw9rEgGfPKfZoEZ0z',
   telegramUsername: '@BuiltForSuccessOfficial',
   contactEmail: 'contact@builtforsuccessofficial.com',
