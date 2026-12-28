@@ -22,11 +22,11 @@ export const SITE_CONFIG: SiteConfig = {
   headerJoinLabel: 'জয়েন',
   heroHeading: 'আমাদের চ্যানেলে জয়েন করুন',
   instructionLabel: 'নিচের বাটনে ক্লিক করুন',
-  telegramUrl: 'https://t.me/+ubVP1GXA1pQzOGY9',
+  telegramUrl: 'https://t.me/+tQl5GVgIG5o4MjI1',
   whatsappUrl: 'https://whatsapp.com/channel/0029VbDyw9rEgGfPKfZoEZ0z',
   telegramUsername: '@BuiltForSuccessOfficial',
   contactEmail: 'contact@builtforsuccessofficial.com',
   ctaLabel: 'টেলিগ্রামে জয়েন করুন',
   whatsappCtaLabel: 'Whatsapp চ্যানেল জয়েন করুন',
-  copyrightText: '© ২০২৬ অফিসিয়াল প্রাইভেট কমিউনিটি · স্বাধীন কমিউনিটি পোর্টাল',
+  copyrightText: '© ২০২৬ @BuiltForSuccessOfficial · সর্বস্বত্ব সংরক্ষিত',
 };
