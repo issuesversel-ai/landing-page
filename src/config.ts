@@ -6,7 +6,6 @@ export interface SiteConfig {
   instructionLabel: string;
   telegramUrl: string;
   whatsappUrl: string;
-  telegramUsername: string;
   contactEmail: string;
   ctaLabel: string;
   whatsappCtaLabel: string;
@@ -24,9 +23,8 @@ export const SITE_CONFIG: SiteConfig = {
   instructionLabel: 'নিচের বাটনে ক্লিক করুন',
   telegramUrl: 'https://t.me/+tQl5GVgIG5o4MjI1',
   whatsappUrl: 'https://whatsapp.com/channel/0029VbDyw9rEgGfPKfZoEZ0z',
-  telegramUsername: '@BuiltForSuccessOfficial',
   contactEmail: 'contact@builtforsuccessofficial.com',
   ctaLabel: 'টেলিগ্রামে জয়েন করুন',
   whatsappCtaLabel: 'Whatsapp চ্যানেল জয়েন করুন',
-  copyrightText: '© ২০২৬ @BuiltForSuccessOfficial · সর্বস্বত্ব সংরক্ষিত',
+  copyrightText: '© ২০২৬ অফিসিয়াল কমিউনিটি · প্রিমিয়াম কমিউনিটি',
 };
