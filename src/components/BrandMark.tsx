@@ -1,15 +1,14 @@
 import { useId } from 'react';
 
 /**
- * Hexagonal glowing brand mark inspired by the reference emblem:
- * cyan-to-violet hexagonal ring, three rounded horizontal bars with dot terminals,
- * and a sleek diagonal warm-gold slash.
+ * Refreshed luxury octagonal sapphire & champagne-gold geometric brand crest:
+ * faceted crystal frame, crisp interlocking sapphire chevrons, and warm gold center diamond.
  */
 export function HexBrandMark({ className = 'h-10 w-10' }: { className?: string }) {
   const uid = useId().replace(/:/g, '');
-  const ringGradId = `hex-ring-${uid}`;
-  const barGradId = `hex-bar-${uid}`;
-  const goldGradId = `hex-gold-${uid}`;
+  const outerGradId = `crest-outer-${uid}`;
+  const chevronGradId = `crest-chevron-${uid}`;
+  const goldGradId = `crest-gold-${uid}`;
 
   return (
     <svg
@@ -19,60 +18,76 @@ export function HexBrandMark({ className = 'h-10 w-10' }: { className?: string }
       className={className}
     >
       <defs>
-        <linearGradient id={ringGradId} x1="12" y1="8" x2="88" y2="92" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#67e8f9" />
-          <stop offset="48%" stopColor="#60a5fa" />
-          <stop offset="100%" stopColor="#c084fc" />
+        <linearGradient id={outerGradId} x1="12" y1="8" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#bae6fd" />
+          <stop offset="46%" stopColor="#38bdf8" />
+          <stop offset="100%" stopColor="#2563eb" />
         </linearGradient>
-        <linearGradient id={barGradId} x1="28" y1="30" x2="72" y2="72" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#99f6e4" />
-          <stop offset="50%" stopColor="#7dd3fc" />
-          <stop offset="100%" stopColor="#c4b5fd" />
+        <linearGradient id={chevronGradId} x1="26" y1="24" x2="74" y2="76" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#e0f2fe" />
+          <stop offset="55%" stopColor="#7dd3fc" />
+          <stop offset="100%" stopColor="#3b82f6" />
         </linearGradient>
-        <linearGradient id={goldGradId} x1="32" y1="72" x2="68" y2="28" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#f5e1b8" />
-          <stop offset="50%" stopColor="#e2bc76" />
-          <stop offset="100%" stopColor="#c5974f" />
+        <linearGradient id={goldGradId} x1="36" y1="36" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#fbf0d8" />
+          <stop offset="55%" stopColor="#e8c682" />
+          <stop offset="100%" stopColor="#c69f58" />
         </linearGradient>
       </defs>
 
-      {/* Outer subtle dark ring */}
-      <circle cx="50" cy="50" r="46" fill="rgba(12, 17, 34, 0.85)" stroke="rgba(255,255,255,0.12)" strokeWidth="1.5" />
+      {/* Outer dark sapphire medallion */}
+      <circle
+        cx="50"
+        cy="50"
+        r="46"
+        fill="rgba(7, 13, 28, 0.9)"
+        stroke="rgba(186,230,253,0.18)"
+        strokeWidth="1.5"
+      />
 
-      {/* Inner glowing hexagon */}
+      {/* Crisp rounded octagonal sapphire frame */}
       <path
-        d="M50 13 82 31.5v37L50 87 18 68.5v-37L50 13Z"
-        fill="#0b1224"
-        stroke={`url(#${ringGradId})`}
-        strokeWidth="4.2"
+        d="M36 14h28l22 22v28L64 86H36L14 64V36l22-22Z"
+        fill="#081226"
+        stroke={`url(#${outerGradId})`}
+        strokeWidth="3.8"
         strokeLinejoin="round"
       />
 
-      {/* Three horizontal bars */}
-      <rect x="31" y="34.5" width="38" height="6" rx="3" fill={`url(#${barGradId})`} />
-      <rect x="36" y="47" width="33" height="6" rx="3" fill={`url(#${barGradId})`} />
-      <rect x="31" y="59.5" width="38" height="6" rx="3" fill={`url(#${barGradId})`} />
+      {/* Subtle inner facet diamond */}
+      <path
+        d="M50 24 76 50 50 76 24 50 50 24Z"
+        stroke="rgba(186,230,253,0.22)"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
 
-      {/* Terminal dots */}
-      <circle cx="31" cy="49.8" r="3.1" fill="#c084fc" />
-      <circle cx="69" cy="37.5" r="2.8" fill="#67e8f9" />
-      <circle cx="69" cy="62.5" r="2.8" fill="#a78bfa" />
-
-      {/* Diagonal warm gold slash */}
-      <line
-        x1="34"
-        y1="67"
-        x2="66"
-        y2="32"
-        stroke={`url(#${goldGradId})`}
-        strokeWidth="3.2"
+      {/* Interlocking upper & lower architectural chevrons */}
+      <path
+        d="M34 45 50 29l16 16"
+        stroke={`url(#${chevronGradId})`}
+        strokeWidth="5"
         strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M34 55 50 71l16-16"
+        stroke={`url(#${chevronGradId})`}
+        strokeWidth="5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+
+      {/* Warm champagne-gold center diamond jewel */}
+      <path
+        d="M50 42 58 50 50 58 42 50 50 42Z"
+        fill={`url(#${goldGradId})`}
       />
     </svg>
   );
 }
 
-/** Filled Telegram paper-plane icon matching the reference */
+/** Filled Telegram paper-plane icon */
 export function TelegramPlaneIcon({ className = 'h-5 w-5' }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
@@ -81,7 +96,7 @@ export function TelegramPlaneIcon({ className = 'h-5 w-5' }: { className?: strin
   );
 }
 
-/** Clean WhatsApp chat-bubble & handset outline icon matching the reference */
+/** Clean WhatsApp chat-bubble & handset outline icon */
 export function WhatsAppIcon({ className = 'h-5 w-5' }: { className?: string }) {
   return (
     <svg
@@ -100,22 +115,22 @@ export function WhatsAppIcon({ className = 'h-5 w-5' }: { className?: string }) 
   );
 }
 
-/** Subtle warm-gold tapping hand pointer with ripple circle on the right side of hero CTAs */
+/** Subtle champagne-gold tapping hand pointer with ripple circle on hero CTAs */
 export function PointerHandIcon({ className = 'h-8 w-8' }: { className?: string }) {
   return (
     <span className="relative inline-flex items-center justify-center" aria-hidden="true">
-      <span className="tap-ring absolute -top-0.5 left-0 h-4.5 w-4.5 rounded-full border border-white/60" />
+      <span className="tap-ring absolute -top-0.5 left-0 h-4.5 w-4.5 rounded-full border border-sky-100/65" />
       <svg viewBox="0 0 32 32" fill="none" className={`tap-bob relative ${className}`}>
         <path
           d="M11 6.5a2 2 0 0 1 4 0v7.1l1.1-.4a2 2 0 0 1 2.5.9l.4-.2a2 2 0 0 1 2.7 1l.4-.1a1.9 1.9 0 0 1 2.4 1.4l.8 3.6c.6 2.9-.2 6-2.4 7.7-1.6 1.2-3.7 1.8-6 1.7-3.4-.1-5.8-1.8-7.4-4.7l-3.3-5.8a1.9 1.9 0 0 1 .9-2.6c1-.5 2.2-.1 2.8.8l1.1 1.7V6.5Z"
-          fill="#f2d68a"
-          stroke="#d1aa50"
+          fill="#f2dc9b"
+          stroke="#c9a259"
           strokeWidth="1.2"
           strokeLinejoin="round"
         />
         <path
           d="M15 13.6v2.6M18.6 14.1v2.6M21.7 14.9v2.4"
-          stroke="#cfa54a"
+          stroke="#b89149"
           strokeWidth="1"
           strokeLinecap="round"
         />

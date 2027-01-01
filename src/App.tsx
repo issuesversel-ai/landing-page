@@ -3,17 +3,17 @@ import {
   ArrowRight,
   ArrowUp,
   CheckCircle2,
-  Link2,
-  MessageSquare,
+  Compass,
+  Globe2,
+  MessageCircleMore,
   MessageSquareMore,
   ShieldCheck,
-  Sparkles,
   Zap,
 } from 'lucide-react';
 import { MotionConfig, motion } from 'motion/react';
 import { useState } from 'react';
-import mobileBg from './assets/images/violet_glass_ribbon_bg_1798491586782.jpg';
-import wideBg from './assets/images/violet_glass_ribbon_wide_1798491587882.jpg';
+import mobileBg from './assets/images/sapphire_crystal_bg_1798813282542.jpg';
+import wideBg from './assets/images/sapphire_crystal_wide_1798813280674.jpg';
 import {
   HexBrandMark,
   PointerHandIcon,
@@ -41,11 +41,11 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="relative min-h-[100dvh] w-full overflow-x-clip bg-[#050814] text-slate-100 selection:bg-violet-500/35 selection:text-white">
-        {/* Fixed responsive abstract 3D glass ribbon background */}
+      <div className="relative min-h-[100dvh] w-full overflow-x-clip bg-[#040812] text-slate-100 selection:bg-sky-500/35 selection:text-white">
+        {/* Fixed responsive abstract 3D sapphire crystal glass ribbon background */}
         <div
           aria-hidden="true"
-          className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#050814]"
+          className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#040812]"
         >
           <img
             src={mobileBg}
@@ -60,8 +60,8 @@ export default function App() {
             className="hidden h-full w-full object-cover object-right opacity-90 md:block"
           />
           {/* Measured dark scrim to keep all text and cards crisp */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#050814]/55 via-[#050814]/25 to-[#050814]/80" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#050814]/70 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#040812]/58 via-[#040812]/28 to-[#040812]/82" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#040812]/72 via-transparent to-transparent" />
         </div>
 
         {/* Main Content Stack */}
@@ -105,46 +105,46 @@ export default function App() {
               {/* Concentric ambient glow */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute h-48 w-48 rounded-full bg-violet-500/20 blur-3xl sm:h-56 sm:w-56"
+                className="pointer-events-none absolute h-48 w-48 rounded-full bg-sky-500/20 blur-3xl sm:h-56 sm:w-56"
               />
 
               {/* Concentric orbit rings */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute h-[228px] w-[228px] rounded-full border border-white/10 sm:h-[268px] sm:w-[268px]"
+                className="pointer-events-none absolute h-[228px] w-[228px] rounded-full border border-sky-200/10 sm:h-[268px] sm:w-[268px]"
               />
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute h-[176px] w-[176px] rounded-full border border-white/12 sm:h-[208px] sm:w-[208px]"
+                className="pointer-events-none absolute h-[176px] w-[176px] rounded-full border border-sky-200/12 sm:h-[208px] sm:w-[208px]"
               />
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute h-[132px] w-[132px] rounded-full border border-white/15 bg-gradient-to-b from-slate-700/35 to-indigo-950/35 backdrop-blur-md sm:h-[154px] sm:w-[154px]"
+                className="pointer-events-none absolute h-[132px] w-[132px] rounded-full border border-sky-100/15 bg-gradient-to-b from-sky-900/35 to-slate-950/45 backdrop-blur-md sm:h-[154px] sm:w-[154px]"
               />
 
-              {/* Central Hexagonal Brand Mark */}
-              <div className="relative z-10 rounded-full p-1 shadow-[0_0_50px_rgba(96,165,250,0.22)]">
+              {/* Central Octagonal Sapphire Brand Crest */}
+              <div className="relative z-10 rounded-full p-1 shadow-[0_0_52px_rgba(56,189,248,0.24)]">
                 <HexBrandMark className="h-[106px] w-[106px] sm:h-[124px] sm:w-[124px]" />
               </div>
 
-              {/* 5 Orbiting Glass Icon Tiles matching screenshot positions */}
-              <div className="orbit-tile float-slow absolute -top-0.5 left-1/2 flex h-11 w-11 -translate-x-1/2 items-center justify-center rounded-2xl text-[#eab366] sm:h-12 sm:w-12">
-                <Link2 className="h-5 w-5" />
+              {/* 5 Orbiting Glass Icon Tiles */}
+              <div className="orbit-tile float-slow absolute -top-0.5 left-1/2 flex h-11 w-11 -translate-x-1/2 items-center justify-center rounded-2xl text-[#e8c682] sm:h-12 sm:w-12">
+                <Globe2 className="h-5 w-5" />
               </div>
 
-              <div className="orbit-tile float-alt absolute left-1 top-10 flex h-12 w-12 items-center justify-center rounded-2xl text-[#c4b5fd] sm:left-3 sm:h-14 sm:w-14">
-                <MessageSquare className="h-5 w-5 sm:h-6 sm:w-6" />
+              <div className="orbit-tile float-alt absolute left-1 top-10 flex h-12 w-12 items-center justify-center rounded-2xl text-sky-300 sm:left-3 sm:h-14 sm:w-14">
+                <MessageCircleMore className="h-5 w-5 sm:h-6 sm:w-6" />
               </div>
 
               <div className="orbit-tile float-slow absolute right-1 top-12 flex h-12 w-12 items-center justify-center rounded-2xl text-[#f3dfb0] sm:right-3 sm:h-14 sm:w-14">
-                <Sparkles className="h-5 w-5 sm:h-6 sm:w-6" />
+                <Compass className="h-5 w-5 sm:h-6 sm:w-6" />
               </div>
 
-              <div className="orbit-tile float-slow absolute bottom-5 left-2.5 flex h-12 w-12 items-center justify-center rounded-2xl text-[#6ee7b7] sm:bottom-6 sm:left-5 sm:h-14 sm:w-14">
+              <div className="orbit-tile float-slow absolute bottom-5 left-2.5 flex h-12 w-12 items-center justify-center rounded-2xl text-emerald-300 sm:bottom-6 sm:left-5 sm:h-14 sm:w-14">
                 <Zap className="h-5 w-5 sm:h-6 sm:w-6" />
               </div>
 
-              <div className="orbit-tile float-alt absolute bottom-6 right-2 flex h-12 w-12 items-center justify-center rounded-2xl text-[#5eead4] sm:bottom-7 sm:right-4 sm:h-14 sm:w-14">
+              <div className="orbit-tile float-alt absolute bottom-6 right-2 flex h-12 w-12 items-center justify-center rounded-2xl text-cyan-300 sm:bottom-7 sm:right-4 sm:h-14 sm:w-14">
                 <ShieldCheck className="h-5 w-5 sm:h-6 sm:w-6" />
               </div>
             </motion.div>
@@ -244,7 +244,7 @@ export default function App() {
               </button>
 
               <div className="text-left">
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#eab366]">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#e8c682]">
                   CHOOSE YOUR CHANNEL
                 </p>
                 <h2 className="mt-3 text-[2rem] font-bold leading-[1.2] tracking-tight text-white sm:text-[2.6rem]">
@@ -281,7 +281,7 @@ export default function App() {
                   href={SITE_CONFIG.telegramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-7 inline-flex w-fit items-center gap-2 text-[15.5px] font-bold text-[#a5b4fc] transition-colors hover:text-[#c7d2fe]"
+                  className="mt-7 inline-flex w-fit items-center gap-2 text-[15.5px] font-bold text-sky-300 transition-colors hover:text-sky-200"
                 >
                   <span>টেলিগ্রাম খুলুন</span>
                   <ArrowRight className="h-4.5 w-4.5" />
@@ -324,7 +324,7 @@ export default function App() {
           {/* SECTION 3: WHY CHOOSE US */}
           <section className="mx-auto w-full max-w-md px-4 py-12 sm:max-w-5xl sm:px-6 sm:py-16">
             <div className="mb-8 text-left sm:mb-10">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#eab366]">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#e8c682]">
                 WHY JOIN US
               </p>
               <h2 className="mt-3 text-[2rem] font-bold leading-[1.2] tracking-tight text-white sm:text-[2.6rem]">
@@ -339,7 +339,7 @@ export default function App() {
               {/* Feature Card 01 */}
               <div className="glass-section-card rounded-[28px] p-6 sm:p-7">
                 <div className="flex items-start justify-between gap-4">
-                  <div className="card-icon-box flex h-13 w-13 items-center justify-center rounded-2xl text-[#c4b5fd]">
+                  <div className="card-icon-box flex h-13 w-13 items-center justify-center rounded-2xl text-sky-300">
                     <MessageSquareMore className="h-6 w-6" />
                   </div>
                   <span className="pt-1 font-mono text-sm font-semibold tabular-nums text-slate-400/80">
@@ -375,7 +375,7 @@ export default function App() {
               {/* Feature Card 03 */}
               <div className="glass-section-card rounded-[28px] p-6 sm:p-7">
                 <div className="flex items-start justify-between gap-4">
-                  <div className="card-icon-box flex h-13 w-13 items-center justify-center rounded-2xl text-[#eab366]">
+                  <div className="card-icon-box flex h-13 w-13 items-center justify-center rounded-2xl text-[#e8c682]">
                     <ShieldCheck className="h-6 w-6" />
                   </div>
                   <span className="pt-1 font-mono text-sm font-semibold tabular-nums text-slate-400/80">
@@ -395,7 +395,7 @@ export default function App() {
           {/* SECTION 4: READY TO JOIN CTA BANNER */}
           <section className="mx-auto w-full max-w-md px-4 pb-12 pt-4 sm:max-w-5xl sm:px-6 sm:pb-16">
             <div className="cta-bottom-card rounded-[30px] px-6 py-10 text-center sm:px-10 sm:py-14">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#eab366]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#e8c682]">
                 READY TO JOIN?
               </p>
               <h2 className="mt-3 break-words text-[1.85rem] font-bold leading-snug tracking-tight text-white sm:text-[2.6rem]">

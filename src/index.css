@@ -7,163 +7,163 @@
 
   html {
     scroll-behavior: smooth;
-    background-color: #050814;
+    background-color: #040812;
   }
 
   body {
     font-family: "Hind Siliguri", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-    background-color: #050814;
+    background-color: #040812;
     color: #f8fafc;
     overflow-x: hidden;
   }
 }
 
-/* Floating top pill header matching reference glass surface */
+/* Floating top pill header — cool midnight sapphire frosted glass */
 .glass-pill-header {
-  background: linear-gradient(135deg, rgba(16, 22, 42, 0.78) 0%, rgba(11, 15, 30, 0.72) 100%);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(135deg, rgba(11, 20, 40, 0.8) 0%, rgba(7, 13, 28, 0.74) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(186, 230, 253, 0.16);
   box-shadow:
-    0 14px 36px rgba(0, 0, 0, 0.55),
-    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    0 14px 36px rgba(0, 0, 0, 0.56),
+    inset 0 1px 0 rgba(224, 242, 254, 0.16);
 }
 
-/* Primary sky-cyan pill CTA in header */
+/* Primary sapphire-to-ice-cyan pill CTA in header */
 .btn-header-join {
-  background: linear-gradient(90deg, #38bdf8 0%, #2ca9ef 50%, #44c4ff 100%);
+  background: linear-gradient(95deg, #2563eb 0%, #0ea5e9 58%, #38bdf8 100%);
   box-shadow:
-    0 0 24px rgba(56, 189, 248, 0.45),
-    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    0 0 26px rgba(14, 165, 233, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
 }
 
 .btn-header-join:hover {
-  background: linear-gradient(90deg, #56ccff 0%, #3ab7fa 50%, #67d1ff 100%);
+  background: linear-gradient(95deg, #3b82f6 0%, #22b8f5 58%, #67d3ff 100%);
   box-shadow:
-    0 0 30px rgba(56, 189, 248, 0.65),
-    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+    0 0 32px rgba(56, 189, 248, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.52);
 }
 
-/* Hero Telegram purple-indigo glass card button */
+/* Hero Telegram — refined ocean sapphire glass gradient */
 .cta-hero-telegram {
   background: linear-gradient(
-    90deg,
-    rgba(131, 90, 238, 0.88) 0%,
-    rgba(122, 108, 235, 0.82) 52%,
-    rgba(99, 130, 232, 0.78) 100%
+    95deg,
+    rgba(29, 78, 216, 0.9) 0%,
+    rgba(30, 114, 224, 0.85) 54%,
+    rgba(14, 165, 233, 0.82) 100%
   );
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(226, 219, 255, 0.35);
+  border: 1px solid rgba(186, 230, 253, 0.36);
   box-shadow:
-    0 16px 40px rgba(105, 82, 224, 0.36),
-    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    0 16px 42px rgba(14, 116, 200, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
 }
 
 .cta-hero-telegram:hover {
   background: linear-gradient(
-    90deg,
-    rgba(143, 105, 245, 0.94) 0%,
-    rgba(132, 118, 242, 0.9) 52%,
-    rgba(110, 142, 242, 0.88) 100%
+    95deg,
+    rgba(37, 99, 235, 0.95) 0%,
+    rgba(38, 128, 238, 0.92) 54%,
+    rgba(34, 180, 245, 0.88) 100%
   );
   box-shadow:
-    0 18px 46px rgba(114, 92, 238, 0.48),
+    0 18px 48px rgba(30, 130, 220, 0.46),
     inset 0 1px 0 rgba(255, 255, 255, 0.45);
 }
 
-/* Hero WhatsApp dark smoked emerald glass button */
+/* Hero WhatsApp — deep slate-teal smoked emerald glass */
 .cta-hero-whatsapp {
   background: linear-gradient(
-    90deg,
-    rgba(18, 32, 42, 0.78) 0%,
-    rgba(22, 34, 48, 0.74) 55%,
-    rgba(30, 34, 52, 0.76) 100%
+    95deg,
+    rgba(12, 30, 38, 0.82) 0%,
+    rgba(15, 32, 46, 0.78) 55%,
+    rgba(16, 28, 48, 0.8) 100%
   );
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(74, 222, 128, 0.24);
+  border: 1px solid rgba(52, 211, 153, 0.28);
   box-shadow:
-    0 14px 36px rgba(0, 0, 0, 0.42),
-    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    0 14px 36px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(209, 250, 229, 0.14);
 }
 
 .cta-hero-whatsapp:hover {
   background: linear-gradient(
-    90deg,
-    rgba(22, 42, 50, 0.86) 0%,
-    rgba(26, 42, 56, 0.82) 55%,
-    rgba(34, 40, 62, 0.84) 100%
+    95deg,
+    rgba(16, 40, 48, 0.9) 0%,
+    rgba(19, 42, 56, 0.86) 55%,
+    rgba(22, 36, 58, 0.88) 100%
   );
-  border-color: rgba(74, 222, 128, 0.42);
+  border-color: rgba(52, 211, 153, 0.48);
 }
 
-/* Translucent section glass cards (Channel & Why cards) */
+/* Translucent sapphire-slate section cards */
 .glass-section-card {
   background:
-    radial-gradient(circle at 82% 18%, rgba(112, 92, 188, 0.2) 0%, transparent 56%),
-    linear-gradient(155deg, rgba(24, 28, 48, 0.78) 0%, rgba(13, 18, 34, 0.82) 100%);
+    radial-gradient(circle at 84% 16%, rgba(56, 189, 248, 0.14) 0%, transparent 55%),
+    linear-gradient(155deg, rgba(16, 26, 46, 0.78) 0%, rgba(9, 15, 30, 0.84) 100%);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(186, 230, 253, 0.12);
   box-shadow:
-    0 18px 46px rgba(0, 0, 0, 0.45),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    0 18px 46px rgba(0, 0, 0, 0.46),
+    inset 0 1px 0 rgba(224, 242, 254, 0.08);
 }
 
-/* Bottom Ready-To-Join card */
+/* Bottom Ready-To-Join card with sapphire & champagne ambient glow */
 .cta-bottom-card {
   background:
-    radial-gradient(circle at 20% 10%, rgba(110, 74, 212, 0.34) 0%, transparent 52%),
-    radial-gradient(circle at 86% 85%, rgba(56, 189, 248, 0.16) 0%, transparent 50%),
-    linear-gradient(160deg, rgba(22, 24, 52, 0.86) 0%, rgba(14, 19, 38, 0.88) 100%);
+    radial-gradient(circle at 18% 12%, rgba(37, 99, 235, 0.28) 0%, transparent 52%),
+    radial-gradient(circle at 86% 84%, rgba(232, 198, 130, 0.14) 0%, transparent 48%),
+    linear-gradient(160deg, rgba(14, 24, 48, 0.88) 0%, rgba(9, 16, 34, 0.9) 100%);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(186, 230, 253, 0.15);
   box-shadow:
-    0 24px 60px rgba(0, 0, 0, 0.52),
-    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    0 24px 60px rgba(0, 0, 0, 0.54),
+    inset 0 1px 0 rgba(224, 242, 254, 0.12);
 }
 
 /* Bottom gradient CTA button */
 .cta-bottom-button {
-  background: linear-gradient(90deg, #7455e6 0%, #6180ea 55%, #4da1f4 100%);
+  background: linear-gradient(95deg, #1d4ed8 0%, #0284c7 55%, #38bdf8 100%);
   box-shadow:
-    0 12px 32px rgba(96, 114, 236, 0.42),
-    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    0 12px 32px rgba(14, 165, 233, 0.36),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
 }
 
 .cta-bottom-button:hover {
-  background: linear-gradient(90deg, #8367f0 0%, #6f8ff2 55%, #62b0fa 100%);
+  background: linear-gradient(95deg, #2563eb 0%, #0ea5e9 55%, #56ccff 100%);
   box-shadow:
-    0 14px 36px rgba(96, 114, 236, 0.55),
-    inset 0 1px 0 rgba(255, 255, 255, 0.42);
+    0 14px 38px rgba(56, 189, 248, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.44);
 }
 
-/* Warm cream-gold gradient for "করুন" headline word */
+/* Warm champagne-gold gradient for "করুন" headline word */
 .gold-text-gradient {
-  background: linear-gradient(180deg, #f9ebd0 0%, #e7c889 58%, #c9a362 100%);
+  background: linear-gradient(180deg, #fbf0d8 0%, #e8c682 56%, #c69f58 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-/* Subtle orbit tile glass */
+/* Orbiting dark sapphire glass icon tiles */
 .orbit-tile {
-  background: linear-gradient(145deg, rgba(36, 40, 64, 0.88) 0%, rgba(17, 21, 38, 0.9) 100%);
+  background: linear-gradient(145deg, rgba(22, 34, 58, 0.9) 0%, rgba(11, 18, 36, 0.92) 100%);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(186, 230, 253, 0.16);
   box-shadow:
-    0 12px 26px rgba(0, 0, 0, 0.45),
-    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    0 12px 26px rgba(0, 0, 0, 0.48),
+    inset 0 1px 0 rgba(224, 242, 254, 0.14);
 }
 
-/* Squircle icon badge inside feature & channel cards */
+/* Squircle icon badge inside channel & numbered feature cards */
 .card-icon-box {
-  background: linear-gradient(145deg, rgba(44, 52, 78, 0.82) 0%, rgba(22, 28, 46, 0.88) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  background: linear-gradient(145deg, rgba(28, 44, 72, 0.84) 0%, rgba(14, 24, 44, 0.9) 100%);
+  border: 1px solid rgba(186, 230, 253, 0.14);
+  box-shadow: inset 0 1px 0 rgba(224, 242, 254, 0.12);
 }
 
 @keyframes float-slow {
